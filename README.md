@@ -28,7 +28,7 @@
 
 1. **Clone the Repository**:
    ```bash
-   git clone https://https://github.com/Yesh045/Tejas.git
+   git clone https://github.com/Yesh045/Tejas.git
    cd Tejas
    ```
 
