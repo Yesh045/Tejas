@@ -28,8 +28,8 @@
 
 1. **Clone the Repository**:
    ```bash
-   git clone https://github.com/yourusername/tejas-assistant.git
-   cd tejas-assistant
+   git clone https://https://github.com/Yesh045/Tejas.git
+   cd Tejas
    ```
 
 2. **Install Dependencies**:
