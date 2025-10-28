@@ -1,0 +1,32 @@
+# 🧠 Tejas AI Assistant Git Ignore
+
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment / API keys
+.env
+
+# Databases
+*.db
+*.sqlite3
+
+# Logs & temporary files
+*.log
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
+
+# Voice/text caches
+voice.txt

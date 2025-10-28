@@ -1,0 +1,19 @@
+# Core AI + Google
+google-generativeai==0.5.2
+python-dotenv==1.0.1
+
+# Speech + Audio
+pyttsx3==2.90
+SpeechRecognition==3.10.0
+PyAudio==0.2.14
+
+# Automation + System Access
+pyautogui==0.9.54
+psutil==5.9.8
+
+# Utilities + Requests
+requests==2.32.3
+packaging==24.1
+beautifulsoup4==4.12.3
+
+# Database (SQLite is built-in, no need to install)
